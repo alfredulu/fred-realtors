@@ -191,7 +191,7 @@ export default function ContactPage() {
                 >
                   Direct Contact
                 </h3>
-                <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-4">
                   {[
                     {
                       icon: <MessageCircle size={16} />,
@@ -214,29 +214,64 @@ export default function ContactPage() {
                       href: "mailto:alfredulu3328@gmail.com",
                       external: false,
                     },
+                    {
+                      icon: (
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" width={16} height={16}>
+                          <rect x="2" y="2" width="20" height="20" rx="5" />
+                          <circle cx="12" cy="12" r="4" />
+                          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
+                        </svg>
+                      ),
+                      label: "Instagram",
+                      value: "@fredrealtors",
+                      href: "https://instagram.com/fredrealtors",
+                      external: true,
+                    },
+                    {
+                      icon: (
+                        <svg viewBox="0 0 24 24" fill="currentColor" width={16} height={16}>
+                          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                      ),
+                      label: "Facebook",
+                      value: "Fred Realtors",
+                      href: "https://facebook.com/fredrealtors",
+                      external: true,
+                    },
+                    {
+                      icon: (
+                        <svg viewBox="0 0 24 24" fill="currentColor" width={16} height={16}>
+                          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                      ),
+                      label: "LinkedIn",
+                      value: "Fred Realtors",
+                      href: "https://linkedin.com/company/fredrealtors",
+                      external: true,
+                    },
                   ].map((item, i) => (
                     <a
                       key={i}
                       href={item.href}
                       target={item.external ? "_blank" : undefined}
                       rel={item.external ? "noopener noreferrer" : undefined}
-                      className="flex items-start gap-4 group"
+                      className="flex items-start gap-3 group"
                     >
                       <div
-                        className="w-9 h-9 flex items-center justify-center shrink-0 mt-0.5"
+                        className="w-8 h-8 flex items-center justify-center shrink-0"
                         style={{ backgroundColor: "rgba(201,168,76,0.1)", color: "#C9A84C" }}
                       >
                         {item.icon}
                       </div>
-                      <div>
+                      <div className="min-w-0">
                         <p
-                          className="text-xs uppercase tracking-wide mb-0.5"
+                          className="text-[0.6rem] uppercase tracking-wide mb-0.5"
                           style={{ color: "rgba(237,237,234,0.4)", fontFamily: "var(--font-dm-sans)" }}
                         >
                           {item.label}
                         </p>
                         <p
-                          className="text-sm group-hover:text-gold transition-colors"
+                          className="text-xs leading-snug group-hover:text-gold transition-colors break-all"
                           style={{ color: "#EDEDEA", fontFamily: "var(--font-dm-sans)" }}
                         >
                           {item.value}
