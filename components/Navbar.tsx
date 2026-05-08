@@ -10,8 +10,8 @@ const navItems = [
     label: "Properties",
     dropdown: [
       { label: "For Sale", href: "/properties?type=sale" },
-      { label: "For Rent", href: "/properties?type=rent" },
-      { label: "Shortlets", href: "/properties?type=shortlet" },
+      { label: "For Rent", href: "/rent" },
+      { label: "Shortlets", href: "/shortlets" },
       { label: "New Developments", href: "/developments" },
     ],
   },
@@ -19,9 +19,9 @@ const navItems = [
     label: "Services",
     dropdown: [
       { label: "Sell Your Property", href: "/sell" },
-      { label: "Property Management", href: "/contact?service=management" },
-      { label: "Investment Advisory", href: "/contact?service=investment" },
-      { label: "Free Valuation", href: "/contact?service=valuation" },
+      { label: "Property Management", href: "/services/management" },
+      { label: "Investment Advisory", href: "/services/investment" },
+      { label: "Free Valuation", href: "/services/valuation" },
     ],
   },
   {
@@ -193,7 +193,7 @@ export default function Navbar() {
             )}
 
             <Link
-              href="/contact?service=valuation"
+              href="/services/valuation"
               className="btn-gold ml-4 text-xs py-2.5 px-5"
             >
               Free Valuation
@@ -287,7 +287,7 @@ export default function Navbar() {
           )}
           <div className="pt-4 pb-2">
             <Link
-              href="/contact?service=valuation"
+              href="/services/valuation"
               className="btn-gold block text-center"
             >
               Free Valuation
