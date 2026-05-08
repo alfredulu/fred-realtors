@@ -113,12 +113,12 @@ export default function Navbar() {
               +234 808 070 0078
             </a>
             <a
-              href="mailto:fredrealtors@gmail.com"
+              href="mailto:alfredulu3328@gmail.com"
               className="items-center gap-1.5 text-[0.65rem] transition-colors duration-200 hover:text-gold hidden md:flex"
               style={{ color: "rgba(237,237,234,0.45)", fontFamily: "var(--font-dm-sans), sans-serif" }}
             >
               <Mail size={11} style={{ color: "#C9A84C" }} />
-              fredrealtors@gmail.com
+              alfredulu3328@gmail.com
             </a>
           </div>
         </div>

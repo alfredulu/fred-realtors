@@ -128,7 +128,7 @@ export default function Footer() {
             <div className="space-y-3.5 mb-8">
               {[
                 { icon: <Phone size={13} />, text: "+234 808 070 0078", href: "tel:+2348080700078" },
-                { icon: <Mail size={13} />, text: "fredrealtors@gmail.com", href: "mailto:fredrealtors@gmail.com" },
+                { icon: <Mail size={13} />, text: "alfredulu3328@gmail.com", href: "mailto:alfredulu3328@gmail.com" },
                 { icon: <MapPin size={13} />, text: "14 Admiralty Way, Lekki Phase 1, Lagos", href: "#" },
                 { icon: <Clock size={13} />, text: "Mon – Sat: 8am – 7pm", href: undefined },
               ].map((item, i) => (
@@ -276,11 +276,11 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="mailto:fredrealtors@gmail.com"
+                    href="mailto:alfredulu3328@gmail.com"
                     className="text-xs transition-colors duration-200 hover:text-gold block"
                     style={{ color: "rgba(237,237,234,0.48)", fontFamily: "var(--font-dm-sans), sans-serif" }}
                   >
-                    fredrealtors@gmail.com
+                    alfredulu3328@gmail.com
                   </a>
                 </li>
                 <li>

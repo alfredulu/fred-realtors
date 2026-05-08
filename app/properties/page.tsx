@@ -19,13 +19,14 @@ const priceRanges = [
 
 function PropertiesContent() {
   const searchParams = useSearchParams();
-  const [type, setType] = useState<string>("");
+  const [type, setType] = useState<string>(searchParams.get("type") || "");
   const [area, setArea] = useState<string>(searchParams.get("area") || "");
   const [beds, setBeds] = useState<string>(searchParams.get("beds") || "");
   const [priceRange, setPriceRange] = useState(0);
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
+    setType(searchParams.get("type") || "");
     setArea(searchParams.get("area") || "");
     setBeds(searchParams.get("beds") || "");
   }, [searchParams]);

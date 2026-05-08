@@ -210,8 +210,8 @@ export default function ContactPage() {
                     {
                       icon: <Mail size={16} />,
                       label: "Email",
-                      value: "fredrealtors@gmail.com",
-                      href: "mailto:fredrealtors@gmail.com",
+                      value: "alfredulu3328@gmail.com",
+                      href: "mailto:alfredulu3328@gmail.com",
                       external: false,
                     },
                   ].map((item, i) => (

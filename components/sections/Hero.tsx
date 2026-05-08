@@ -6,7 +6,7 @@ import { Search } from "lucide-react";
 
 export default function Hero() {
   const [mounted, setMounted] = useState(false);
-  const [searchType, setSearchType] = useState("");
+  const [searchType, setSearchType] = useState("sale");
   const [searchArea, setSearchArea] = useState("");
   const [searchBeds, setSearchBeds] = useState("");
   const [searchPrice, setSearchPrice] = useState("");

@@ -11,19 +11,19 @@ const team = [
     name: "Fredrick Adeyemi",
     role: "Founder and Managing Director",
     bio: "Fredrick has 18 years of experience in Lagos real estate across residential, commercial and off-plan sales. He founded Fred Realtors in 2013 after leading sales teams at two of Lagos's largest property firms.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=600&q=80",
   },
   {
     name: "Ngozi Eze",
     role: "Head of Residential Sales",
     bio: "Ngozi specialises in high-end residential properties across Ikoyi, Lekki and Victoria Island. She has closed over 200 residential transactions and is known for her direct, no-nonsense approach to negotiation.",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80",
   },
   {
     name: "Balogun Taiwo",
     role: "Head of Property Management",
     bio: "Taiwo oversees property management for over 80 landlords across Lagos. He handles tenant sourcing, rent collection, maintenance coordination and lease renewals for residential and commercial properties.",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?w=600&q=80",
   },
 ];
 
@@ -66,7 +66,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
   return (
     <div
       className="border-b"
-      style={{ borderColor: "#2E2E2E" }}
+      style={{ borderColor: "rgba(26,26,26,0.12)" }}
     >
       <button
         className="w-full flex items-center justify-between py-5 text-left gap-4"
@@ -76,7 +76,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
           className="text-base font-light"
           style={{
             fontFamily: "var(--font-cormorant), Georgia, serif",
-            color: "#EDEDEA",
+            color: "#1A1A1A",
           }}
         >
           {q}
@@ -84,7 +84,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         <ChevronDown
           size={18}
           className="shrink-0 transition-transform duration-300"
-          style={{ color: "#C9A84C", transform: open ? "rotate(180deg)" : "none" }}
+          style={{ color: "#A8873A", transform: open ? "rotate(180deg)" : "none" }}
         />
       </button>
       <div
@@ -94,7 +94,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         <p
           className="pb-5 text-sm leading-relaxed"
           style={{
-            color: "rgba(237,237,234,0.65)",
+            color: "rgba(26,26,26,0.68)",
             fontFamily: "var(--font-dm-sans), sans-serif",
           }}
         >
