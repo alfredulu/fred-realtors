@@ -7,7 +7,6 @@ import PropertyCard from "@/components/PropertyCard";
 import ScrollReveal from "@/components/ScrollReveal";
 import { properties } from "@/data/properties";
 import {
-  MessageCircle,
   Wifi,
   Zap,
   Wind,
@@ -46,7 +45,7 @@ export default function ShortletsPage() {
   }, [area, beds]);
 
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Hero */}
       <div
         className="relative py-16 lg:py-24 overflow-hidden"
@@ -65,16 +64,7 @@ export default function ShortletsPage() {
               Prices quoted per night.
             </p>
             <div className="flex flex-wrap gap-4 mt-8">
-              <a
-                href="https://wa.me/2348080700078?text=Hello%20Fred%20Realtors%2C%20I%20am%20looking%20for%20a%20shortlet%20apartment."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-gold flex items-center gap-2"
-              >
-                <MessageCircle size={15} />
-                Book via WhatsApp
-              </a>
-              <a href="#listings" className="btn-outline">
+              <a href="#listings" className="btn-gold">
                 Browse Apartments
               </a>
             </div>
@@ -242,37 +232,6 @@ export default function ShortletsPage() {
           </div>
         </ScrollReveal>
 
-        {/* WhatsApp CTA */}
-        <ScrollReveal>
-          <div
-            className="mt-8 p-8 lg:p-12 text-center"
-            style={{ backgroundColor: "#242424", border: "1px solid #2E2E2E" }}
-          >
-            <h3
-              className="text-2xl lg:text-3xl font-light mb-3 text-off-white"
-              style={{ fontFamily: "var(--font-cormorant), Georgia, serif" }}
-            >
-              Ready to book your stay?
-            </h3>
-            <p
-              className="text-sm mb-8 max-w-md mx-auto"
-              style={{ color: "rgba(237,237,234,0.6)", fontFamily: "var(--font-dm-sans), sans-serif" }}
-            >
-              WhatsApp us with your preferred dates and apartment type and we
-              will confirm availability and send you the booking details within
-              the hour.
-            </p>
-            <a
-              href="https://wa.me/2348080700078?text=Hello%20Fred%20Realtors%2C%20I%20would%20like%20to%20book%20a%20shortlet%20apartment."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-gold inline-flex items-center gap-2"
-            >
-              <MessageCircle size={16} />
-              Book via WhatsApp
-            </a>
-          </div>
-        </ScrollReveal>
       </div>
     </div>
   );

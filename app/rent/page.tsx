@@ -1,11 +1,10 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Link from "next/link";
 import PropertyCard from "@/components/PropertyCard";
 import ScrollReveal from "@/components/ScrollReveal";
 import { properties } from "@/data/properties";
-import { MessageCircle, FileText, Key, Home } from "lucide-react";
+import { FileText, Key, Home } from "lucide-react";
 
 const rentalProperties = properties.filter((p) => p.type === "rent");
 
@@ -57,7 +56,7 @@ export default function RentPage() {
   }, [area, beds, priceRange]);
 
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Header */}
       <div
         className="py-16 lg:py-24"
@@ -232,42 +231,6 @@ export default function RentPage() {
           </div>
         </div>
 
-        {/* WhatsApp CTA */}
-        <ScrollReveal>
-          <div
-            className="mt-10 p-8 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-6"
-            style={{ backgroundColor: "#242424", border: "1px solid #2E2E2E" }}
-          >
-            <div>
-              <h3
-                className="text-2xl font-light mb-2 text-off-white"
-                style={{ fontFamily: "var(--font-cormorant), Georgia, serif" }}
-              >
-                Not seeing what you need?
-              </h3>
-              <p
-                className="text-sm"
-                style={{ color: "rgba(237,237,234,0.6)", fontFamily: "var(--font-dm-sans), sans-serif" }}
-              >
-                Tell us your requirements and we will find matching properties from our off-market network.
-              </p>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-              <a
-                href="https://wa.me/2348080700078?text=Hello%20Fred%20Realtors%2C%20I%20am%20looking%20for%20a%20rental%20property."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-gold flex items-center gap-2"
-              >
-                <MessageCircle size={15} />
-                WhatsApp Us
-              </a>
-              <Link href="/properties?type=rent" className="btn-outline">
-                All Rentals
-              </Link>
-            </div>
-          </div>
-        </ScrollReveal>
       </div>
     </div>
   );

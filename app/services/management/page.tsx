@@ -59,7 +59,7 @@ const whoItIsFor = [
 
 export default function ManagementPage() {
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Header */}
       <div
         className="py-16 lg:py-24"

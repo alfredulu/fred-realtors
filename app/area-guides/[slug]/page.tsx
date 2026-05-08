@@ -33,7 +33,7 @@ export default async function AreaDetailPage({ params }: Props) {
   const areaProperties = getPropertiesByArea(area.name);
 
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Hero */}
       <div className="relative h-[50vh] lg:h-[60vh] overflow-hidden">
         <Image

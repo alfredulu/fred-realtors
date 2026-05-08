@@ -23,7 +23,7 @@ const statusColor: Record<string, string> = {
 
 export default function DevelopmentsPage() {
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Header */}
       <div
         className="py-16 lg:py-24 relative overflow-hidden"

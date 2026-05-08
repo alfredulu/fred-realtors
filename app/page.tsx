@@ -4,7 +4,6 @@ import StatsBar from "@/components/sections/StatsBar";
 import WhyFred from "@/components/sections/WhyFred";
 import NeighborhoodSpotlight from "@/components/sections/NeighborhoodSpotlight";
 import Testimonials from "@/components/sections/Testimonials";
-import WhatsAppCTA from "@/components/sections/WhatsAppCTA";
 
 export default function HomePage() {
   return (
@@ -15,7 +14,6 @@ export default function HomePage() {
       <WhyFred />
       <NeighborhoodSpotlight />
       <Testimonials />
-      <WhatsAppCTA />
     </>
   );
 }

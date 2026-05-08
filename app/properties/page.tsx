@@ -19,14 +19,13 @@ const priceRanges = [
 
 function PropertiesContent() {
   const searchParams = useSearchParams();
-  const [type, setType] = useState<string>(searchParams.get("type") || "");
+  const [type, setType] = useState<string>("");
   const [area, setArea] = useState<string>(searchParams.get("area") || "");
   const [beds, setBeds] = useState<string>(searchParams.get("beds") || "");
   const [priceRange, setPriceRange] = useState(0);
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
-    setType(searchParams.get("type") || "");
     setArea(searchParams.get("area") || "");
     setBeds(searchParams.get("beds") || "");
   }, [searchParams]);
@@ -50,7 +49,7 @@ function PropertiesContent() {
   };
 
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Page header */}
       <div
         className="py-14 lg:py-20"

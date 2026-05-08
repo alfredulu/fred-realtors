@@ -45,7 +45,7 @@ export default async function PropertyDetailPage({ params }: Props) {
   );
 
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Hero image */}
       <div className="relative h-[55vh] lg:h-[65vh] overflow-hidden">
         <Image

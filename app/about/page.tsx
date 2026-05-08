@@ -107,7 +107,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen pt-20" style={{ backgroundColor: "#1A1A1A" }}>
+    <div className="min-h-screen pt-28" style={{ backgroundColor: "#1A1A1A" }}>
       {/* Header */}
       <div
         className="relative py-16 lg:py-24 overflow-hidden"
